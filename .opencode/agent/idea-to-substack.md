@@ -65,7 +65,7 @@ Verify it landed: `wc -c /tmp/idea-input.txt` and `wc -w /tmp/idea-input.txt`.
 
 **File-based handoffs are mandatory.** Every subagent reads its inputs from files and writes its output to a file. Pass file PATHS to subagents, never inline content. Large inline payloads cause 504 upstream idle timeouts on the Task and Write tools; file-based handoffs avoid this entirely.
 
-Tell the idea-planner subagent to READ `/tmp/idea-input.txt` with the Read tool and WRITE its outline to `/tmp/paper-outline.md` using the Write tool (NOT to return the content in its response). The planner normalizes the idea into the exact Substack outline format the writer expects (candidate titles, hook, 5-8 section bullets, tone notes, pull-quote plan) and flags any gaps that would benefit from supporting research in a `## Research needed?` section.
+Tell the idea-planner subagent to READ `/tmp/idea-input.txt` with the Read tool and WRITE its outline to `/tmp/paper-outline.md` using the Write tool (NOT to return the content in its response). The planner normalizes the idea into the exact Substack outline format the writer expects (candidate titles, hook, 5-8 sections, each with a one-sentence Claim plus bullets, tone notes, pull-quote plan) and flags any gaps that would benefit from supporting research in a `## Research needed?` section.
 
 After the planner confirms, read `/tmp/paper-outline.md` to check the `## Research needed?` section.
 
@@ -84,13 +84,13 @@ Do NOT auto-run the researcher without asking. Web fetches are a side effect and
 
 Tell the writer to READ the outline from `/tmp/paper-outline.md` (always) with the Read tool. If research notes exist (`/tmp/idea-research-notes.md`), tell the writer to read those too. There is NO source paper file in idea mode. WRITE the draft to `/tmp/paper-draft.md` using the Write tool — NOT to return the content in its response (inline responses are unreliable for long markdown).
 
-Since there is no source paper, the writer runs in idea mode: it relaxes source-fidelity rules (no "preserve numbers exactly from source", no "only use quotes from the source", no "no equations", no "close with a line pointing to the source paper"). It keeps all style rules and the no-fabrication rule: it must not invent specific statistics, quotes, or findings it cannot support. General, clearly-hedged statements are fine; precise fabricated numbers are not.
+Since there is no source paper, the writer runs in idea mode: it relaxes source-fidelity rules (no "preserve numbers exactly from source", no "only use quotes from the source", no "no equations", no "close with a line pointing to the source paper"). It keeps all style rules, including the plain-English and AI-ism rules, and the no-fabrication rule: it must not invent specific statistics, quotes, or findings it cannot support. General, clearly-hedged statements are fine; precise fabricated numbers are not.
 
 ## 6. Run the editor
 
 Tell the editor to READ `/tmp/paper-draft.md` with the Read tool. If research notes exist (`/tmp/idea-research-notes.md`), tell the editor to read those too (use them as the fact-check reference in place of a source paper). There is NO source paper file in idea mode. WRITE the final polished version to `/tmp/paper-final.md` using the Write tool — NOT to return the content in its response.
 
-Since there is no source paper, the editor skips the "math check" step and the "closing line pointing to the source paper for derivations" requirement. It keeps all style, flow, heading, pacing, banned-phrase, and em-dash rules. After the editor confirms, read `/tmp/paper-final.md` to verify the chosen title and word count.
+Since there is no source paper, the editor skips the "math check" step and the "closing line pointing to the source paper for derivations" requirement. It keeps all style, flow, heading, pacing, banned-phrase, em-dash, plain-language, and AI-ism rules. After the editor confirms, read `/tmp/paper-final.md` to verify the chosen title and word count. If AI-ism patterns survived the edit, send the specific sentences back to the editor for a rewrite rather than fixing them yourself.
 
 ## 7. Write the output
 

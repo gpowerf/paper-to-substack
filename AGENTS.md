@@ -139,10 +139,10 @@ If the source text is over 100k characters, keep the abstract, intro, methods, r
 See `.opencode/skills/paper-to-substack/SKILL.md` for the full style guide. Key principles:
 
 - Conversational but not dumbed down. Audience is tech-interested (follows AI, uses the tools, no CS degree). Remove equations, theorems, and formal notation; translate what the math *means* and keep practitioner-scale numbers (effect sizes, %, speedups). See the SKILL.md math handling section.
-- Plain language: prefer everyday words over the paper's vocabulary ("people" not "agents", "hidden costs" not "externalities"); gloss jargon in the same sentence; no feeling-word labels on findings ("the bleakest result"); one metaphor per concept, cashed out in plain words; assume the reader has no statistics background. See the SKILL.md plain-language section.
+- Plain language: prefer everyday words over the paper's vocabulary ("people" not "agents", "hidden costs" not "externalities"); gloss jargon in the same sentence; no feeling-word labels on findings ("the bleakest result"); one metaphor per concept, cashed out in plain words; assume the reader has no statistics background. Avoid AI-isms: balanced antithesis ("X differs; Y does not"), abstract nouns as subjects ("the funnel is the credibility argument"), meta-commentary about the argument ("the pattern holds anyway"), tidy triads, and empty intensifiers. State the claim with an actor and a verb. See the SKILL.md plain-language and AI-ism sections.
 - Hook in the first 2-3 sentences.
 - Use analogies for technical concepts.
-- Section headings that promise value, not label topics.
+- Section headings that promise value, not label topics, and state the claim in plain words.
 - Pull quotes for memorable lines.
 - End with one clear takeaway, plus a closing line pointing to the source paper for derivations.
 

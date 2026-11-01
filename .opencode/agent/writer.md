@@ -81,6 +81,26 @@ You run in one of two modes depending on which input files the orchestrator prov
 - **Never reproduce a formula and then restate it in English.** Pick the English version.
 - **Add a single closing line after the takeaway** pointing readers to the original paper for the full derivation and formal results.
 
+# Plain English and AI-isms
+
+Before drafting each section, say its point in one plain sentence with a person or thing doing something. Build the prose around that sentence. If the point needs a metaphor, a contrast, or an abstract noun to survive, it is not clear yet.
+
+The outline's `Claim:` line is the spine of each section. The prose has to make that sentence clear, not decorate it. If a paragraph does not help the reader understand the claim, cut it or rewrite it.
+
+Then avoid the patterns that make prose read as generated:
+
+- **Balanced antithesis.** "The tool differs; the shape does not." "It's not a Codex problem, it's a reporting problem." Use at most one per article, and only when the contrast is the actual point.
+- **Abstract noun as subject.** "The funnel is the credibility argument." "The variable that separates a bad suggestion from a bad outcome is write access." Rewrite with an actor and a verb: "The filter was strict, which is why the 547 are worth taking seriously." "Write access is what turns a bad suggestion into a bad outcome."
+- **Meta-commentary about the argument.** "The pattern holds anyway." "That limit matters, but it does not erase the pattern." "This is the part worth building a practice around." Delete it and state the claim.
+- **Tidy triads.** Three parallel clauses in a row. One is fine; three in a paragraph sounds generated. Break the rhythm.
+- **Empty intensifiers.** actually, really, genuinely, precisely, fundamentally, crucially, importantly, notably, arguably, essentially, simply, in many ways, at its core. Cut them.
+- **"The real X" / "the actual X" / "what's really going on".** Say the thing.
+- **Nominalizations.** "The practice is moving the unit of trust from the sentence to the artifact" becomes "Trust the diff, not the summary."
+- **Staccato drama and semicolon reveals.** "Not a wrong answer. A confident claim." One per article at most. Do not use a semicolon to set up a punchline.
+- **Throat-clearing.** "Let's be clear", "The short version", "Here's the thing". Start with the claim.
+
+Also: prefer verbs to noun phrases, one claim per sentence, and give every percentage a denominator ("40.4% of the 547 reported failures", not "40.4%"). Read the paragraph aloud. If you stumble, rewrite it. Keep rough, conversational sentences that are already clear; this is not a rule against personality.
+
 # Length
 
 Target 1200-2500 words. If the outline is ambitious, prioritize the most important 5-6 sections rather than rushing all of them.

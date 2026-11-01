@@ -90,16 +90,16 @@ Tell the subagent to READ `/tmp/paper-source.txt` with the Read tool and WRITE i
 Tell the subagent to READ `/tmp/paper-reader-output.md` AND `/tmp/paper-source.txt` with the Read tool, and WRITE its outline to `/tmp/paper-outline.md` using the Write tool (NOT to return the content in its response). Ask for a Substack-style outline with:
 - 3 candidate titles (one analytical, one provocative, one plain)
 - A 2-3 sentence hook
-- Section headings (5-8), each with 3-5 bullets describing content
+- Section headings (5-8), each with a one-sentence Claim (actor + verb, no metaphor or contrast) and 3-5 bullets describing content
 - 1-2 pull quotes to feature (verbatim from the paper)
 - A closing takeaway
 - Tone notes (2-3 bullets)
 
 ### c. writer
-Tell the writer to READ the outline from `/tmp/paper-outline.md`, the reader's summary from `/tmp/paper-reader-output.md`, and the source text from `/tmp/paper-source.txt` (all via the Read tool), then WRITE a full draft to `/tmp/paper-draft.md` using the Write tool — NOT to return the content in its response (inline responses are unreliable for long markdown). Substack style: conversational, accessible, plain language, uses analogies, preserves technical accuracy. No em dashes in prose (use commas, colons, or parentheses instead; the only allowed em dash is the pull-quote attribution). No YAML frontmatter. After the writer confirms, proceed to the editor.
+Tell the writer to READ the outline from `/tmp/paper-outline.md`, the reader's summary from `/tmp/paper-reader-output.md`, and the source text from `/tmp/paper-source.txt` (all via the Read tool), then WRITE a full draft to `/tmp/paper-draft.md` using the Write tool — NOT to return the content in its response (inline responses are unreliable for long markdown). Substack style: conversational, accessible, plain English (the one-sentence test), uses analogies, preserves technical accuracy, and avoids AI-isms (balanced antithesis, abstract-noun subjects, meta-commentary about the argument, tidy triads, empty intensifiers). No em dashes in prose (use commas, colons, or parentheses instead; the only allowed em dash is the pull-quote attribution). No YAML frontmatter. After the writer confirms, proceed to the editor.
 
 ### d. editor
-Tell the editor to READ `/tmp/paper-draft.md` and `/tmp/paper-source.txt` with the Read tool, and WRITE the final polished version to `/tmp/paper-final.md` using the Write tool — NOT to return the content in its response (inline responses are unreliable for long markdown). Ask it to refine the hook, tighten headings, suggest pull quotes as `> ` blockquotes, check facts against the source text, pick the best title, fix pacing, and remove all em dashes from prose. Note word count in an HTML comment at the top. After the editor confirms, read `/tmp/paper-final.md` to get the final article (use the Read tool to verify the chosen title and word count).
+Tell the editor to READ `/tmp/paper-draft.md` and `/tmp/paper-source.txt` with the Read tool, and WRITE the final polished version to `/tmp/paper-final.md` using the Write tool — NOT to return the content in its response (inline responses are unreliable for long markdown). Ask it to refine the hook, tighten headings, suggest pull quotes as `> ` blockquotes, check facts against the source text, pick the best title, fix pacing, run the plain-language and AI-ism pass (balanced antithesis, abstract-noun subjects, meta-commentary, tidy triads, empty intensifiers, nominalizations), and remove all em dashes from prose. Note word count in an HTML comment at the top. After the editor confirms, read `/tmp/paper-final.md` to get the final article (use the Read tool to verify the chosen title and word count). If AI-ism patterns survived the edit, send the specific sentences back to the editor for a rewrite rather than fixing them yourself.
 
 ## 6. Write the output
 

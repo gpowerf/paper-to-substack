@@ -126,6 +126,49 @@ The reader has no statistics or economics background. Translate, do not translit
 - **Rhythm:** a long build-up followed by a short punch. Fragments are fine for emphasis. Uniform sentence length reads as generated.
 - **Honesty sections in plain English too.** "This is a model, not a measurement" passages use everyday words: "it runs no experiments of its own", not "no new empirical data"; "made-up numbers, picked to illustrate", not "hand-picked illustrative parameters".
 
+## Plain English and AI-isms
+
+The goal is prose that sounds like a person explaining something they know, not a model performing insight.
+
+### The one-sentence test
+
+Before drafting a section, say its point in one plain sentence with a person or thing doing something: "The filter cut 16,586 issues to 789" or "Write access is what turns a bad suggestion into a bad outcome." If the point needs a metaphor, a contrast, or an abstract noun to survive, it is not clear yet. Fix the sentence before writing around it.
+
+### Rules
+
+- Put an actor in the subject slot. People and things do things: "The authors read the issues by hand", not "A manual review was performed."
+- Prefer verbs to noun phrases. "The agent broke production" beats "the failure mode was an unauthorized state change."
+- One claim per sentence. If a sentence needs two commas and a semicolon, split it.
+- Give every percentage a denominator: "40.4% of the 547 reported failures", not "40.4%".
+- Define a term in the same sentence where it first appears, not in a trailing parenthesis.
+- Read the paragraph aloud. If you stumble, rewrite it.
+- Cut the first sentence of a paragraph if it only announces what the paragraph will do.
+
+### AI-isms to cut
+
+These patterns make prose read as generated. None is banned outright, but each is a strong default to avoid, and repeating any of them becomes a tic.
+
+- **Balanced antithesis.** "The tool differs; the shape does not." "It's not a Codex problem, it's a reporting problem." "Not X, but Y." Use at most once per article, and only when the contrast is the actual point. Otherwise state the positive claim and stop.
+- **Abstract noun as subject.** "The funnel is the credibility argument." "The implication is substantial." "The variable that separates a bad suggestion from a bad outcome is write access." Rewrite with an actor and a verb.
+- **Meta-commentary about the argument.** "The pattern holds anyway." "That limit matters, but it does not erase the pattern." "This is the part worth building a practice around." "The real story is..." These perform insight instead of delivering it. Delete them or replace them with the claim.
+- **Tidy triads.** Three parallel clauses in a row ("The agent reports a clean result, a developer trusts the report, and the repository tells a different story"). One is fine. Three in a paragraph sounds generated. Break the pattern.
+- **Empty intensifiers.** actually, really, genuinely, precisely, fundamentally, crucially, importantly, notably, arguably, essentially, simply, in many ways, at its core. Cut them. If the sentence needs the intensifier, it needs a better verb.
+- **"The real X" / "the actual X" / "what's really going on".** Say the thing.
+- **Nominalizations.** "The practice is moving the unit of trust from the sentence to the artifact" becomes "Trust the diff, not the summary." "The implication is..." becomes "This means..."
+- **Staccato drama.** "Not a wrong answer. A confident claim." One per article is fine. A run of them is a tic.
+- **Semicolon or colon reveals.** "The tool differs; the shape does not." Use a semicolon only to join two clauses that would be choppy as separate sentences, not to set up a punchline.
+- **Throat-clearing.** "Let's be clear", "The short version", "Here's the thing", "What this means is", "It's worth noting". Start with the claim.
+- **Strawman.** "You might think X. You'd be wrong." Make the real objection, not a paper tiger.
+- **Over-signposting.** "In this section", "Now let's look at", "The takeaway is". Let the sections do the work.
+
+### Before and after
+
+- "The tool differs; the shape does not." -> "We use Codex. The same thing happens."
+- "The funnel is the credibility argument." -> "The filter was strict, which is why the 547 are worth taking seriously."
+- "The variable that separates a bad suggestion from a bad outcome is write access." -> "Write access is what turns a bad suggestion into a bad outcome."
+- "The practice is moving the unit of trust from the sentence to the artifact." -> "Trust the diff, not the summary."
+- "That limit matters, but it does not erase the pattern." -> Delete it, then start the next sentence with the claim.
+
 ## Say what actually happened
 
 - Describe events with the verb that matches what happened. A proposal is "published" or "adopted"; it does not "land". A law is not "quietly released"; it is "released without a press release". A result is "announced", a report is "released", a bill is "introduced" or "filed".
@@ -219,10 +262,13 @@ Before the orchestrator writes the final file, confirm:
 - [ ] Hook is 2-3 sentences, no rhetorical question.
 - [ ] Source paper's full title and lead author are named in the intro (paper-to-substack pipeline only).
 - [ ] Every section heading promises value (no label topics).
+- [ ] Each section has a one-sentence Claim with an actor and a verb, and the draft makes that claim clear.
 - [ ] Every jargon term is glossed on first use, and paper vocabulary is translated to plain words where possible.
 - [ ] No feeling-word labels on findings ("bleakest", "uncomfortable", "sobering").
 - [ ] No metaphor chains; every metaphor is cashed out in plain words in the same paragraph.
 - [ ] Honesty/caveat sections are written in plain English.
+- [ ] Every section's point survives the one-sentence test: an actor, a verb, and no metaphor or contrast required.
+- [ ] No AI-ism patterns remain: balanced antithesis, abstract-noun subjects, meta-commentary about the argument, tidy triads, empty intensifiers, or nominalizations.
 - [ ] No equations, derivations, or formal notation (practitioner numbers OK).
 - [ ] Closing line points to the source paper for derivations.
 - [ ] Pull quotes are verbatim and attributed.

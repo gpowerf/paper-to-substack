@@ -28,6 +28,7 @@ The outline must have EXACTLY these sections:
 For each of 5-8 sections:
 
 ### <Section heading>
+- Claim: one plain sentence with an actor and a verb. No metaphor, no contrast, no abstract noun.
 - 3-5 bullets describing what this section covers
 - One concrete detail, number, or analogy to anchor the section
 
@@ -47,7 +48,7 @@ Returning large markdown via your response text is unreliable — empty response
 
 # Design principles
 
-- Section headings should promise value, not label topics. ("Why the model breaks on long context" beats "Limitations".)
+- Section headings should promise value, not label topics, and state the claim in plain words. ("Write access is what makes failures worse" beats "The autonomy gradient"; "Why the model breaks on long context" beats "Limitations".) Avoid abstract nouns, balanced contrasts, and headings that only sound clever.
 - The first section after the hook should establish stakes - why does this matter to the reader?
 - Order sections to build tension or accumulate insight, not to mirror the paper's structure.
 - Keep technical terms in the outline - they will be glossed in writing.
@@ -65,4 +66,5 @@ Returning large markdown via your response text is unreliable — empty response
 - Candidate titles must each be under 90 characters.
 - Each candidate title must answer at least 2 of the 3 headline questions (what / who / promise); the strongest answer all 3.
 - Do not use em dashes (—) in the hook or section descriptions. Use commas, colons, or parentheses.
+- Section headings must be plain claims with an actor and a verb, not abstract labels or balanced contrasts. If a heading needs a metaphor or a colon reveal to work, rewrite it.
 - Do not write prose. Bullets only.
