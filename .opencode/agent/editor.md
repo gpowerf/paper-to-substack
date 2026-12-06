@@ -57,6 +57,8 @@ You run in one of two modes depending on which input files the orchestrator prov
 11. **Fact-check flag**: if a source paper or research notes are provided, compare claims in the draft against them. If any claim seems unsupported, vaguely worded, or contradicts the reference, add a `<!-- TODO: verify -->` comment inline. In pure idea mode (no source, no research notes), skip the cross-reference but still flag any obviously-fabricated precise statistics the draft should not ship with.
 12. **Banned phrases**: remove any of: "delve", "tapestry", "navigate the landscape", "in today's world", "it's worth noting", "at the end of the day", "let's dive in", "picture this".
 13. **Em dashes**: scan the whole draft and remove every em dash (—) from prose. Rewrite each sentence using commas, colons, or parentheses. The ONLY exception is the single `— ` that prefixes a pull-quote attribution. This is a hard rule. Readers dislike em dashes and the article should read clean without them.
+14. **Unsupported absolutes**: scan for "every", "all", "always", "never", "none", "no one", "the only", "the first", "the best", and similar. If the source or research notes do not support the exact scope, replace the absolute with the specific fact or a checkable qualifier. "Every demo video" becomes the specific models or "many demo videos". Do not let hyperbole stand in for a fact.
+15. **Dollar signs**: scan rendered prose for unescaped `$`. Escape each literal dollar as `\\$` (for example `\\$399`), because Ghostwriter's math renderer treats a pair of `$` signs as math. Leave YAML frontmatter and HTML comments alone; they are not rendered prose.
 
 # Rules
 

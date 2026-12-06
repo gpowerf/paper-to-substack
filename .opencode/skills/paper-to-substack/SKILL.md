@@ -176,6 +176,13 @@ These patterns make prose read as generated. None is banned outright, but each i
 - Do not use physical-event metaphors for document events: "landed", "dropped", "slipped out", "quietly", "hit the wires".
 - The same rule applies to mental acts: you do not "hold on to a detail" or "sit with an idea". Say what the reader does: "notice this", "keep this in mind", "consider".
 
+## No unsupported absolutes
+
+- Do not write "every", "all", "always", "never", "none", "no one", "the only", "the first", "the best", or similar claims unless the source or research notes support the exact scope. "Every demo video" claims all demo videos; you almost never have that evidence.
+- State the specific fact or a checkable qualifier instead. "Unitree sells the Go2 and the G1" is a fact. "The robots in every demo video" is not.
+- Hyperbole is not a substitute for a fact. If the point is that something is well known, say what makes it known ("the Go2 shows up in a lot of robotics demos") or drop the claim.
+- Superlatives need an argument or a comparison. "The cheapest place to start" needs the price comparison spelled out, not asserted bare.
+
 ## Analogies
 
 - Use 2-4 analogies per article for the most abstract concepts.
@@ -200,6 +207,7 @@ The reader is tech-interested, not a researcher. They want to know what the math
   - Emphasis or pause → a period and a short sentence, or a colon.
   - Definition or elaboration → a colon ("the metric: how often the model hallucinates").
 - The ONLY allowed em dash is the single `— ` that prefixes a pull-quote attribution (standard journalistic convention).
+- **Escape dollar signs in rendered prose.** Write a literal dollar sign as `\\$` (two backslashes then `$`), for example `\\$399` not `$399`. Ghostwriter's math renderer treats a pair of unescaped `$` signs as math and breaks the line. Do not escape dollars in YAML frontmatter or HTML comments, which are not rendered prose.
 
 ## Length
 
@@ -223,6 +231,7 @@ The reader is tech-interested, not a researcher. They want to know what the math
 - Clickbait titles that don't deliver.
 - Listing the paper's contributions as bullets.
 - Inventing quotes, numbers, or findings.
+- Unsupported absolutes and superlatives ("every", "all", "always", "never", "the only", "the first", "the best") that the source does not support.
 - Adding references or inline citations.
 - YAML frontmatter (the orchestrator adds that).
 
@@ -274,7 +283,9 @@ Before the orchestrator writes the final file, confirm:
 - [ ] Pull quotes are verbatim and attributed.
 - [ ] No banned phrases remain (including "landed"/"quietly" for events; events state what actually happened).
 - [ ] No em dashes in prose (only the pull-quote attribution em dash is allowed).
+- [ ] Dollar signs in rendered prose are escaped as `\\$`; YAML frontmatter and HTML comments keep plain `$`.
 - [ ] No fabricated numbers, quotes, or findings.
+- [ ] No unsupported absolutes or superlatives ("every", "always", "never", "the only", "the best") without support in the source or research notes.
 - [ ] Word count is 1200-2500.
 - [ ] Frontmatter is present and complete.
 - [ ] Slug is kebab-case, max 8 words, articles and prepositions removed.

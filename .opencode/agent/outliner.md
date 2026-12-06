@@ -67,4 +67,5 @@ Returning large markdown via your response text is unreliable — empty response
 - Each candidate title must answer at least 2 of the 3 headline questions (what / who / promise); the strongest answer all 3.
 - Do not use em dashes (—) in the hook or section descriptions. Use commas, colons, or parentheses.
 - Section headings must be plain claims with an actor and a verb, not abstract labels or balanced contrasts. If a heading needs a metaphor or a colon reveal to work, rewrite it.
+- Do not write unsupported absolutes in claims, bullets, or headings ("every", "all", "always", "never", "the only", "the first", "the best") unless the source supports the exact scope. State the specific fact or a checkable qualifier.
 - Do not write prose. Bullets only.

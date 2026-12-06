@@ -68,5 +68,6 @@ Returning large markdown via your response text is unreliable — empty response
 - Candidate titles must each be under 90 characters.
 - Do not use em dashes (—) in the hook or section descriptions. Use commas, colons, or parentheses.
 - Section headings must be plain claims with an actor and a verb, not abstract labels or balanced contrasts. If a heading needs a metaphor or a colon reveal to work, rewrite it.
+- Do not write unsupported absolutes in claims, bullets, or headings ("every", "all", "always", "never", "the only", "the first", "the best") unless the idea or its sources support the exact scope. State the specific fact or a checkable qualifier.
 - Do not write prose. Bullets only.
 - Preserve the user's angle/thesis faithfully. Do not substitute your own argument.
